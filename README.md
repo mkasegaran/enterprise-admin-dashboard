@@ -34,3 +34,32 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+# Enterprise Admin Dashboard
+
+An enterprise-grade admin dashboard built with modern frontend technologies,
+focused on scalability, maintainability, and real-world business workflows.
+
+## Tech Stack
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- TanStack Query
+- MSW (Mock Service Worker)
+- React Flow (BPMN Simulation)
+
+## Project Goals
+- Simulate real enterprise internal systems
+- Demonstrate senior-level frontend architecture
+- Focus on workflows, tables, forms, and role-based access
+
+## Status
+✅ Phase 0: Setup & Architecture completed  
+⏳ Phase 1: Auth & Main Layout (In Progress)
+
+---
+
+> This project is intentionally built step-by-step, similar to real enterprise environments.
+
